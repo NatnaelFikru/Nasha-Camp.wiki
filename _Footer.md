@@ -1,1 +1,1 @@
-IE TEAM
+![Our Team](https://economictimes.indiatimes.com/industry/services/retail/deep-discount-its-amazon-walmart-flipkart-vs-rest-of-india-in-draft-ecommerce-policy/articleshow/65236946.cms)IE TEAM
